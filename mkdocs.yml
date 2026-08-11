@@ -1,0 +1,35 @@
+site_name: Mr-Whiskerss Pentest Blog
+site_url: https://mr-whiskerss.github.io/
+site_author: Mr-Whiskerss
+site_description: Penetration testing notes, write-ups, and methodologies maybe some 3D printing and rants.
+
+repo_name: Mr-Whiskerss/Mr-Whiskerss.github.io
+repo_url: https://github.com/Mr-Whiskerss/Mr-Whiskerss.github.io
+
+theme:
+  name: material
+  palette:
+    # Dark mode configuration
+    - scheme: slate
+      primary: black
+      accent: red
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - def_list
+  - footnotes
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
