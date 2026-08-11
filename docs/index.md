@@ -1,4 +1,4 @@
-# MrWhiskers Blog Security hacking rants 3D prints and DIY 
+# MrWhiskers Blog Security, Hacking, Rants, 3D prints and DIY 
 
 Documenting my thoughts!
 
